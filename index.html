@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Violet Wynmere · Game Developer & Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Violet Wynmere — game developer and designer based in Greater Seattle."
+    />
+    <meta property="og:title" content="Violet Wynmere" />
+    <meta property="og:description" content="Game developer & designer · Greater Seattle" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://violetwynmere.com" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='4' y='24' fill='%23ded4bf' font-family='serif' font-size='20'%3EVW%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="site-frame" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a href="#home" class="logo" data-nav="home">Violet Wynmere</a>
+      <h1 class="header-title header-title--empty" id="header-title" aria-hidden="true"></h1>
+      <button
+        type="button"
+        class="menu-btn"
+        id="menu-btn"
+        aria-label="Open portfolio"
+        aria-expanded="false"
+        aria-controls="portfolio-menu"
+      >
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Hamburger → horizontal novels / portfolio panel -->
+    <aside
+      class="portfolio-menu"
+      id="portfolio-menu"
+      aria-hidden="true"
+      aria-label="portfolio directory"
+    >
+      <div class="novels-camera">
+        <div class="novels-track" id="novels-track" role="list"></div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <!-- Home: single viewport, three-column etching layout -->
+      <section class="view view-home is-active" id="view-home" data-view="home">
+        <div class="home-stage">
+          <aside class="home-etching home-etching--left" aria-hidden="true"></aside>
+          <div class="home-center">
+            <div class="home-center__frame">
+              <div class="home-emblem" aria-hidden="true">
+                <img
+                  src="assets/images/woman.jpg"
+                  alt=""
+                  class="home-emblem__portrait"
+                  width="76"
+                  height="96"
+                />
+              </div>
+              <h2 class="home-headline">Violet Wynmere</h2>
+              <p class="home-tagline">Game Developer &amp; Designer</p>
+              <p class="home-blurb">Greater Seattle area</p>
+              <nav class="home-links" aria-label="Quick links">
+                <a href="https://www.linkedin.com/in/violet-mire/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:violetwynmere@gmail.com">Email</a>
+              </nav>
+            </div>
+          </div>
+          <aside class="home-etching home-etching--right" aria-hidden="true"></aside>
+        </div>
+      </section>
+
+      <!-- Category & project overviews (Process-style layout) -->
+      <section class="view" id="view-overview" data-view="overview">
+        <div class="process-layout overview-layout">
+          <div class="process-hero" id="overview-hero" data-reveal></div>
+          <div class="process-scroll overview-scroll" id="overview-scroll"></div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="view view-contact" id="view-contact" data-view="contact">
+        <div class="contact-layout">
+          <div class="contact-inner" data-reveal>
+            <h2>CONTACT</h2>
+            <p class="subtitle">Open to collaboration, contracts, and full-time roles.</p>
+            <div class="contact-links">
+              <a href="mailto:violetwynmere@gmail.com">Send an Email</a>
+              <a href="https://www.linkedin.com/in/violet-mire/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+              <a href="https://calendly.com/violetwynmere/30mine" target="_blank" rel="noopener noreferrer">Schedule a Chat</a>
+            </div>
+            <a href="#home" class="contact-back" data-nav="home">← Back to About</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="media-lightbox" class="media-lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button type="button" class="media-lightbox__backdrop" tabindex="-1" aria-hidden="true"></button>
+      <figure class="media-lightbox__figure">
+        <img class="media-lightbox__img" src="" alt="" />
+      </figure>
+      <button type="button" class="media-lightbox__close" aria-label="Close preview">×</button>
+    </div>
+
+    <script src="js/portfolio-data.js"></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
